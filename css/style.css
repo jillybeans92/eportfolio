@@ -538,3 +538,11 @@ body {
   .home-hero.has-photo .hero-moon { left: 0; right: auto; }
   .home-hero.has-photo .hero-portrait { left: calc(150px * 0.62 - 150px * 0.32); right: auto; }
 }
+
+/* ---------- Videos in artifact panels ---------- */
+.artifact-view video {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #000;
+}
